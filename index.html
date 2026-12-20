@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10152c">
+    <meta name="description" content="Enter Wonderverse, a magical world of exploration, discovery and challenges.">
+
+    <title>Wonderverse | Explore Beyond</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="app">
+
+        <!-- Homepage -->
+        <section id="home" class="home-page">
+            <div class="home-content">
+                <p class="eyebrow">A WORLD BEYOND IMAGINATION</p>
+
+                <h1>Wonderverse</h1>
+
+                <p class="tagline">
+                    Three worlds. Endless wonders.
+                    One journey waiting for you.
+                </p>
+
+                <button id="beginBtn" class="begin-btn">
+                    Enter Wonderverse <span>✦</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- World selection -->
+        <section id="worlds" class="world-page hidden">
+            <button class="back-btn" id="homeBtn">← Home</button>
+
+            <h2>Choose Your World</h2>
+            <p class="world-intro">Every world holds a secret. Are you ready?</p>
+
+            <div class="world-list">
+
+                <button class="world-option" data-world="nature">
+                    <span>🌿</span>
+                    <span>Enchanted Wild</span>
+                    <small>Discover the wonders of nature</small>
+                </button>
+
+                <button class="world-option" data-world="fantasy">
+                    <span>🏰</span>
+                    <span>Fantasy Realm</span>
+                    <small>Enter a world of magic</small>
+                </button>
+
+                <button class="world-option" data-world="archive">
+                    <span>📜</span>
+                    <span>Forgotten Archive</span>
+                    <small>Uncover secrets of the past</small>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- Game area -->
+        <section id="game" class="game-page hidden">
+            <button id="worldsBtn" class="back-btn">← Worlds</button>
+            <div id="gameContent"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

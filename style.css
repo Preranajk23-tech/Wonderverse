@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    font-family: Georgia, serif;
+    background: #10152c;
+    color: white;
+}
+
+body {
+    min-height: 100vh;
+}
+
+#app {
+    min-height: 100vh;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.home-page,
+.world-page,
+.game-page {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+.home-page {
+    background-image:
+        linear-gradient(rgba(5, 8, 25, 0.35), rgba(5, 8, 25, 0.55)),
+        url("images/Entry.jpg");
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: #f4d99a;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(42px, 10vw, 90px);
+    color: #f8dfa3;
+    text-shadow: 0 0 25px rgba(255, 218, 150, 0.6);
+    margin-bottom: 18px;
+}
+
+.tagline {
+    font-size: clamp(16px, 3vw, 21px);
+    line-height: 1.7;
+    margin-bottom: 35px;
+    color: #f2e9dc;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.begin-btn {
+    border: 1px solid #f1d59b;
+    background: rgba(20, 24, 45, 0.45);
+    color: #ffe7b0;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.begin-btn:hover {
+    background: rgba(241, 213, 155, 0.2);
+    transform: translateY(-3px);
+}
+
+.begin-btn span {
+    margin-left: 8px;
+}
+
+.world-page,
+.game-page {
+    padding: 35px 22px;
+    text-align: center;
+    background-color: #10152c;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.world-page {
+    background-image:
+        linear-gradient(rgba(5, 8, 25, 0.45), rgba(5, 8, 25, 0.65)),
+        url("images/Entry.jpg");
+}
+
+.world-page h2 {
+    font-size: clamp(30px, 7vw, 48px);
+    color: #f8dfa3;
+    margin-top: 45px;
+}
+
+.world-intro {
+    margin: 15px 0 40px;
+    line-height: 1.6;
+}
+
+.world-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    max-width: 550px;
+    margin: auto;
+}
+
+.world-option {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: white;
+    text-shadow: 0 2px 8px #000;
+    font-size: 23px;
+}
+
+.world-option > span:first-child {
+    font-size: 38px;
+}
+
+.world-option small {
+    font-size: 14px;
+    color: #eee1cb;
+}
+
+.world-option:hover {
+    transform: scale(1.04);
+    color: #f8dfa3;
+}
+
+.back-btn {
+    background: transparent;
+    border: 1px solid #f1d59b;
+    color: #ffe7b0;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .home-page,
+    .world-page,
+    .game-page {
+        background-position: center;
+    }
+
+    .eyebrow {
+        letter-spacing: 3px;
+        font-size: 10px;
+    }
+
+    .world-page,
+    .game-page {
+        padding: 25px 16px;
+    }
+
+    .world-option {
+        padding: 10px;
+    }
+
+    button {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
