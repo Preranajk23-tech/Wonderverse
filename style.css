@@ -40,7 +40,7 @@ body {
 .home-page {
     background-image:
         linear-gradient(rgba(5, 8, 25, 0.35), rgba(5, 8, 25, 0.55)),
-        url("images/Entry.jpg");
+        url(Entry.jpg");
 
     display: flex;
     align-items: center;
