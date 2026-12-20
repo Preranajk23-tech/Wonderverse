@@ -13,7 +13,7 @@ const worldData = {
     // 🌿 ENCHANTED WILD
     nature: {
         name: "Enchanted Wild",
-        background: "images/Enchanted wild.jpg",
+        background: "Enchanted wild.jpg",
         description: "Where nature hides its greatest wonders.",
         story: "Deep inside the Enchanted Wild, the ancient forest is losing its glow. The animals, plants and rivers hold clues to restoring its magic. Can you uncover the secrets of nature?",
 
@@ -96,7 +96,7 @@ const worldData = {
     // 🏰 FANTASY REALM
     fantasy: {
         name: "Fantasy Realm",
-        background: "images/Fantasy realm.jpg",
+        background: "Fantasy realm.jpg",
         description: "Where imagination becomes reality.",
         story: "Beyond the silver mountains lies a magical kingdom covered in snow. Its ancient story scrolls have been scattered across the realm. Meet legendary characters, explore snowy mysteries and solve the riddles to restore the kingdom's magic.",
 
@@ -186,7 +186,7 @@ const worldData = {
     // 📜 FORGOTTEN ARCHIVE
     archive: {
         name: "Forgotten Archive",
-        background: "images/Forgotten archive.jpg",
+        background: "Forgotten archive.jpg",
         description: "Where forgotten stories await discovery.",
         story: "You have entered an ancient Indian archive filled with epic tales, remarkable discoveries and stories passed down through generations. The pages are waiting for a curious explorer. Discover the wisdom, courage and achievements hidden in the past.",
 
